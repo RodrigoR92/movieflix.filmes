@@ -1,0 +1,20 @@
+spring:
+  application:
+    name=filmes
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/db_moveflix
+    username: postgres
+    password :
+    driver-class-name: org.postgresql.Driver
+
+    jpa:
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
+      show-sql: true
+
+    flyway:
+      enable: true
+
+movieflix:
+  security:
+    secret: "palavra-secreta"
