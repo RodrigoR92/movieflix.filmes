@@ -1,5 +1,6 @@
 package com.movieflix.filmes.service;
 
+import com.movieflix.filmes.entity.User;
 import com.movieflix.filmes.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;

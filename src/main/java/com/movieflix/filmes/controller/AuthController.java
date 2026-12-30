@@ -1,6 +1,7 @@
 package com.movieflix.filmes.controller;
 
 import com.movieflix.filmes.UsernameOrPasswordInvalidException;
+import com.movieflix.filmes.config.TokenService;
 import com.movieflix.filmes.controller.request.LoginRequest;
 import com.movieflix.filmes.controller.request.UserRequest;
 import com.movieflix.filmes.controller.response.LoginResponse;
@@ -15,7 +16,6 @@ import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.Authentication;
-import org.springframework.security.core.token.TokenService;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;

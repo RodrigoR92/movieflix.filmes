@@ -3,6 +3,7 @@ package com.movieflix.filmes.controller;
 import com.movieflix.filmes.controller.request.StreamingRequest;
 import com.movieflix.filmes.controller.response.StreamingResponse;
 import com.movieflix.filmes.entity.Streaming;
+import com.movieflix.filmes.mapper.StreamingMapper;
 import com.movieflix.filmes.service.StreamingService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
